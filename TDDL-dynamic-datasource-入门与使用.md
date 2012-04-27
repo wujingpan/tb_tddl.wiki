@@ -3,9 +3,7 @@ Tddl(Taobao Distribute Data Layer)是整个淘宝数据库体系里面具有非�
 Tddl整个产品包括对应用透明的分库分表层 和 具有众多特性的动态数据源，本期先开源动态数据源，下期开源分库分表层。
 
 动态数据源的主要特性有: 
-
 1.数据库主备和动态切换
-
 2.带权重的读写分离 
 3.单线程读重试 
 4.集中式数据源信息管理和动态变更 
@@ -18,5 +16,5 @@ Tddl整个产品包括对应用透明的分库分表层 和 具有众多特性�
 
 这些特性解决了一些数据库使用的基本问题,并且降低了数据库运维的成本.
 
-快速入门和示例使用说明： http://rdc.taobao.com/team/jm/archives/1645
+快速入门和示例使用说明： http://rdc.taobao.com/team/jm/archives/1645  <br/>
 基本介绍：http://rdc.taobao.com/team/jm/archives/1642
